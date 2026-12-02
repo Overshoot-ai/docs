@@ -5,15 +5,13 @@ description: "The Overshoot API shuts down on Sat Dec 5 2026 at 10:00 AM PT. Dat
 
 The Overshoot API shuts down on Saturday, December 5, 2026 at 10:00 AM PT. This covers v0.2, v1, v1beta, the playground, `https://platform.overshoot.ai`, and the LiveKit and TURN servers behind Streams. Overshoot now offers inference optimization as a service.
 
-Full details: [overshoot.ai/api-sunset](https://platform.overshoot.ai/sunset).
+Full details: [platform.overshoot.ai/sunset](https://platform.overshoot.ai/sunset).
 
 ## Dates
 
 | Date (PT) | What happens |
 |---|---|
 | Nov 15, 2026 | Responses carry `Deprecation`, `Sunset: Sat, 05 Dec 2026 18:00:00 GMT` and `Link` headers. |
-| Nov 17, 2026, 10:00-10:30 AM | Test 1: every request returns the shutdown error. Service resumes after the window. |
-| Dec 1, 2026, 10:00 AM-12:00 PM | Test 2: same as test 1. |
 | Dec 5, 2026, 10:00 AM | Shutdown. Every request returns the shutdown error. |
 
 Credits keep working until the shutdown. Unused paid credit is refunded on December 5. Stored data is deleted within 90 days of the shutdown.
