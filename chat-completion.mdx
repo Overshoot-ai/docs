@@ -12,7 +12,7 @@ The Chat Completion API is the building block of almost every AI application tod
 A Chat Completion Request contains primarily two attributes:
 
 - `model`: The model the user would like to run
-- `messages`: A structured chat-form representation of the prompt. Basically a list containing system messages, user messages (”user questions”), assistant messages and tool calls.
+- `messages`: A structured chat-form representation of the prompt. Basically a list containing system messages, user messages ("user questions"), assistant messages and tool calls.
 
 <Accordion title="Example of Chat Completion request">
   ```json request.json
@@ -132,7 +132,7 @@ For Vision Language Models (VLM), image and video data can be passed in the mess
 
 If a message contains an image / video, it will get converted into tokens and interleaved with the text.
 
-Note: some models don't allow you to interleave text and images
+Note: some models don't allow you to interleave text and images.
 
 ## Using Overshoot with Chat Completion
 
@@ -147,7 +147,7 @@ When you create a stream and connect it to your camera source, Overshoot allows 
 }
 ```
 
-- Use `type=video_url` to refer to a segment in the video. Unlike the frame, a video segment must have a `start` and `end` . If no `end` is specified, we default to `now`. For example, to refer to the last 5 seconds of the stream,
+- Use `type=video_url` to refer to a segment in the video. Unlike the frame, a video segment must have a `start` and `end`. If no `end` is specified, we default to `now`. For example, to refer to the last 5 seconds of the stream,
 
 ```json wrap
 {"type": "video_url", "video_url": {"url": "ovs://streams/{stream_id}?start_offset_ms=-5000"}}
@@ -159,11 +159,11 @@ When you create a stream and connect it to your camera source, Overshoot allows 
 {"type": "video_url", "video_url": {"url": "ovs://streams/{stream_id}?start_offset_ms=0&end_offset_ms=300000"}}
 ```
 
-The mental model here is that when you create a `Stream` , Overshoot gives you a handle to reference any part (or all) of the stream in any conversation with any model.
+The mental model here is that when you create a `Stream`, Overshoot gives you a handle to reference any part (or all) of the stream in any conversation with any model.
 
 That is, you can:
 
-- Have a model look at multiple segments of the same stream in the same converstion
+- Have a model look at multiple segments of the same stream in the same conversation
 - The model can also watch segments from different streams at the same time
 - Have small model watch the stream for a specific event and escalate it to a bigger model
 - Have multiple models watch the same stream for a given event and only escalate it if event is triggered
